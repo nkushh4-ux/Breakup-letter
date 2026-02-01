@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Ridhima ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      max-width: 400px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+    }
+    button {
+      margin: 15px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #00e676;
+      color: #003300;
+    }
+    .no {
+      background: #ff1744;
+      color: white;
+      position: absolute;
+
+      }
+     
+      
+  </style>
+</head>
+<img src="pf2.jpeg" width="150" style="position:absolute; top:20px; left:20px;">
+<img src="pf3.jpeg" width="150" style="position:absolute; top:20px; right:20px;">
+<img src="pf4.jpeg" width="150" style="position:absolute; bottom:20px; left:40%; transform:translateX(-50%);">
+<img src="pf5.jpeg" width="150" style="position:absolute; bottom:20px; right:20px;">
+<img src="pf6.jpeg" width="150" style="position:absolute; bottom:20px; left:20px;">
+<img src="pf7.jpeg" width="150" style="position:absolute; top:20px; left:30%; transform:translateX(-50%);">
+<img src="pf8.jpeg" width="150" style="position:absolute; top:50%; right:20px; transform:translateY(-50%);">
+<img src="pf1.jpeg" width="150" style="position:absolute; top:50%; left:20px; transform:translateY(-50%);">
+<img src="pf9.jpeg" width="300" style="position:absolute; bottom:20px; right:30%; transform:translateX(50%);">
+<img src="pf10.jpeg" width="150" style="position:absolute; top:50%; left:20%; transform:translate(-50%, -50%);">
+<img src="pf11.jpeg" width="150" style="position:absolute; top:40px; right:30%; transform:translateX(50%);">
+<img src="pf12.jpeg" width="150" style="position:absolute; bottom:20%; left:20%; transform:translate(-50%, 50%);">
+
+<script>
+  window.addEventListener('click', () => {
+    const m = document.getElementById('bg-music');
+    if (m) {
+      m.muted = false;
+      m.volume = 0.5;
+      m.play();
+    }
+  }, { once: true });
+</script>
+
+<body>
+  <audio autoplay loop muted id="bg-music">
+  <source src="khat.mp3" type="audio/mpeg">
+</audio>
+
+
+  <div class="card" id="card">
+    <h1>Ridhima ❤️</h1>
+    <p>
+      I made this just for you.<br>
+      You make my days brighter and my smile bigger.
+    </p>
+    <h2>Will you be my Valentine?</h2>
+    <button class="yes" onclick="yesClick()">Yes 💖</button>
+    <button class="no" id="noBtn" onmouseover="moveNo()">No 😢</button>
+  </div>
+
+  <script>
+  function yesClick() {
+    document.getElementById("card").innerHTML = `
+      <h1>YAY! 💕</h1>
+      <p>You just made me the happiest person ever 💖 muahhhhh, I LOVE YOU BEBOOO</p>
+
+      <div class="Stickers">
+        <img src="https://i.pinimg.com/originals/8c/bb/9b/8cbb9b70ce1e8f18f721119a064c1c3b.gif" width="120">
+        <img src="https://media.tenor.com/5EYt5mnIMvwAAAAm/silly-cat-dance.webp" width="120">
+        <img src="https://media.tenor.com/qR1sGRNmfqsAAAAM/besito-catlove.gif" width="120">
+        <img src="rdihima.jpeg" width="120">
+      </div>
+    `;
+    }
+
+  function moveNo() {
+    const btn = document.getElementById("noBtn");
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+  }
+
+  </script>
+
+</body>
+</html>
